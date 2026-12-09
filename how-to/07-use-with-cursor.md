@@ -29,7 +29,7 @@ Create the file if it doesn't exist.
   "mcpServers": {
     "groupdocs-conversion": {
       "command": "dnx",
-      "args": ["GroupDocs.Conversion.Mcp@26.7.0", "--yes"],
+      "args": ["GroupDocs.Conversion.Mcp@26.12.1", "--yes"],
       "env": {
         "GROUPDOCS_MCP_STORAGE_PATH": "/Users/you/Documents"
       }
@@ -41,7 +41,7 @@ Create the file if it doesn't exist.
 - Replace the storage path with an **absolute path** to the folder Cursor should
   operate on. On Windows use `"C:\\Users\\you\\Documents"` (double-escaped) or
   forward slashes.
-- Omit `@26.7.0` to always pull the latest stable.
+- Omit `@26.12.1` to always pull the latest stable.
 - Add `"GROUPDOCS_LICENSE_PATH": "…/GroupDocs.Total.lic"` to `env` to remove the
   evaluation watermark and lift eval limits from converted output. `convert`,
   `get_supported_formats`, and `get_document_info` all still work in evaluation
@@ -71,7 +71,7 @@ directly with `dotnet.exe`:
 }
 ```
 
-Populate the cache first by running `dnx GroupDocs.Conversion.Mcp@26.7.0 --yes` once
+Populate the cache first by running `dnx GroupDocs.Conversion.Mcp@26.12.1 --yes` once
 in a terminal, then point `args[0]` at the resulting
 `…\.nuget\packages\groupdocs.conversion.mcp\<version>\tools\net10.0\any\GroupDocs.Conversion.Mcp.dll`.
 
@@ -85,7 +85,7 @@ in a terminal, then point `args[0]` at the resulting
       "args": [
         "run", "--rm", "-i",
         "-v", "/Users/you/Documents:/data",
-        "ghcr.io/groupdocs-conversion/conversion-net-mcp:26.7.0"
+        "ghcr.io/groupdocs-conversion/conversion-net-mcp:26.12.1"
       ]
     }
   }
